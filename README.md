@@ -1,7 +1,5 @@
+I practice multiple forms of art. That includes coding.
 
-
-Game Designer at heart
-I’m currently working on #Sum-Project
 You can find me on: 
 
 <br/>
